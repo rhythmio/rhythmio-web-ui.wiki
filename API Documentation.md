@@ -24,7 +24,7 @@ be missinterpred with the mime type.
 
 #### List all albums
 
-	GET /library/albums
+	GET /library/albums.json
 
 Lists all albums available in the library. The information about the included
 tracks are not included and must be requested separately.
@@ -61,11 +61,11 @@ information about tracks as required.
 
 #### List all tracks
 
-	GET /library/tracks
+	GET /library/tracks.json
 
 #### List all tracks of an album
 
-	GET /library/albums/<album_id>/tracks
+	GET /library/albums/<album_id>/tracks.json
 
 
 ### Playlists
