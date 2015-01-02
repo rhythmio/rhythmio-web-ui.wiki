@@ -1,0 +1,1 @@
+The REST Interface for Rhythm/io is used to access and control the server application.
