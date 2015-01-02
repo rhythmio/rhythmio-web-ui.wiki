@@ -20,7 +20,22 @@ Library
 
 ### Filters
 
+The library can be filtered by `genres`, `artists` and `composers`. 
+
 #### List attributes
+
+	GET /library/<filter>/
+
+#### List by attribute
+
+	GET /library/<filter>/<attribute>/
+
+### Albums
+
+### Tracks
+
+### Playlists
+
 
 Player
 --------------------------------------------------------------------------------
