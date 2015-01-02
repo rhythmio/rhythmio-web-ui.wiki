@@ -12,8 +12,8 @@ Library
 
 The library is a collection of media files.
 
-TODO Decide whether the user can switch between multiple libraries or everything
-is inside a single library.
+[**TODO** Decide whether the user can switch between multiple libraries or everything
+is inside a single library.]
 
 
 ### Albums
@@ -24,7 +24,7 @@ be missinterpred with the mime type.
 
 #### List all albums
 
-	GET /library/albums/
+	GET /library/albums
 
 Lists all albums available in the library. The information about the included
 tracks are not included and must be requested separately.
@@ -32,6 +32,7 @@ tracks are not included and must be requested separately.
 ```json
 [
   {
+    "id": "asdf",
     "title": "Appetite for Destruction",
     "artist": "Guns N’ Roses",
     "released": "1987",
@@ -52,13 +53,34 @@ tracks are not included and must be requested separately.
 ```
 
 
+### Tracks
+
+A track is always part of an album. Since a library may vary between a few
+and hundred thousands of tracks the UI will load albums first and load
+information about tracks as required.
+
+#### List all tracks
+
+	GET /library/tracks
+
+#### List all tracks of an album
+
+	GET /library/albums/<album_id>/tracks
+
+
+### Playlists
+
+A playlist is a custom group of tracks that is defined by the user or created
+on the fly according to defined parameters without touching albums.
+
+#### Get all playlists
+
+	GET /library/playlists
+
 Player
 --------------------------------------------------------------------------------
 
 
 Services
 --------------------------------------------------------------------------------
-
-
-
 
